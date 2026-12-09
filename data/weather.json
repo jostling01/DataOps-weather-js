@@ -13,25 +13,24 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 11.46,
-    "feels_like": 11.09,
-    "temp_min": 11.2,
-    "temp_max": 12.17,
-    "pressure": 1030,
-    "humidity": 93,
-    "sea_level": 1030,
-    "grnd_level": 1028
+    "temp": 11.87,
+    "feels_like": 11.41,
+    "temp_min": 11.19,
+    "temp_max": 12.73,
+    "pressure": 1026,
+    "humidity": 88,
+    "sea_level": 1026,
+    "grnd_level": 1024
   },
   "visibility": 10000,
   "wind": {
-    "speed": 0.89,
-    "deg": 290,
-    "gust": 3.58
+    "speed": 4.63,
+    "deg": 290
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1796786856,
+  "dt": 1796838209,
   "sys": {
     "type": 2,
     "id": 2082605,
@@ -43,5 +42,5 @@
   "id": 2655095,
   "name": "Bournemouth",
   "cod": 200,
-  "_last_updated_utc": "2026-12-09T03:27:36.609Z"
+  "_last_updated_utc": "2026-12-09T17:43:29.731Z"
 }
