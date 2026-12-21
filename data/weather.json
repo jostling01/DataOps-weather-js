@@ -13,35 +13,35 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 7.96,
-    "feels_like": 7.01,
-    "temp_min": 7.68,
-    "temp_max": 8.31,
-    "pressure": 1008,
+    "temp": 7.03,
+    "feels_like": 7.03,
+    "temp_min": 6.34,
+    "temp_max": 7.31,
+    "pressure": 1009,
     "humidity": 90,
-    "sea_level": 1008,
+    "sea_level": 1009,
     "grnd_level": 1007
   },
   "visibility": 10000,
   "wind": {
-    "speed": 1.79,
-    "deg": 286,
-    "gust": 4.47
+    "speed": 0.45,
+    "deg": 0,
+    "gust": 1.79
   },
   "clouds": {
-    "all": 99
+    "all": 96
   },
-  "dt": 1797808283,
+  "dt": 1797828290,
   "sys": {
     "type": 2,
     "id": 2082605,
     "country": "GB",
-    "sunrise": 1797753978,
-    "sunset": 1797782623
+    "sunrise": 1797840411,
+    "sunset": 1797869048
   },
   "timezone": 0,
   "id": 2655095,
   "name": "Bournemouth",
   "cod": 200,
-  "_last_updated_utc": "2026-12-20T23:11:23.568Z"
+  "_last_updated_utc": "2026-12-21T04:44:50.165Z"
 }
