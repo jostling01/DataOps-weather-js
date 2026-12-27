@@ -8,29 +8,29 @@
       "id": 803,
       "main": "Clouds",
       "description": "broken clouds",
-      "icon": "04d"
+      "icon": "04n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 11.01,
-    "feels_like": 10.44,
+    "temp": 11.24,
+    "feels_like": 10.74,
     "temp_min": 10.64,
-    "temp_max": 11.34,
+    "temp_max": 11.64,
     "pressure": 1021,
-    "humidity": 87,
+    "humidity": 89,
     "sea_level": 1021,
     "grnd_level": 1019
   },
   "visibility": 10000,
   "wind": {
-    "speed": 4.63,
-    "deg": 260
+    "speed": 5.14,
+    "deg": 240
   },
   "clouds": {
     "all": 75
   },
-  "dt": 1798375923,
+  "dt": 1798397081,
   "sys": {
     "type": 2,
     "id": 2082605,
@@ -42,5 +42,5 @@
   "id": 2655095,
   "name": "Bournemouth",
   "cod": 200,
-  "_last_updated_utc": "2026-12-27T12:52:03.872Z"
+  "_last_updated_utc": "2026-12-27T18:44:41.406Z"
 }
